@@ -5,3 +5,7 @@ labsim-main/
 *.log
 old/
 ._*
+old.*
+*-old.*
+old-*
+schoolwork/*
