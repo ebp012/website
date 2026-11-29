@@ -9,3 +9,5 @@ old.*
 *-old.*
 old-*
 schoolwork/*
+*/build.sh
+*.wasm
