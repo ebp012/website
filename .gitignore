@@ -11,3 +11,4 @@ old-*
 schoolwork/*
 */build.sh
 *.wasm
+stuff.*

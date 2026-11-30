@@ -6,7 +6,7 @@
     <title id='tab-title'>eshaan's website</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"  type='text/css'/>
     <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
-    <link href='http://aryabhata.aeonic.me/styles/sigma.css' rel='stylesheet' type='text/css' />
+    <link href='styles/sigma.css' rel='stylesheet' type='text/css' />
     <link href='indexstyle.css' rel='stylesheet' type='text/css'/>
     <style>
       #bgcontainer {
@@ -70,15 +70,6 @@
                 <td style='min-width: 33.333333%; font-family: courier;'>
                   <p id='hello-text'>Hello, I'm Eshaan B. Patel.</p>
                   <p><small style='font-size:10px;font-weight:bold;line-height:12px !important;' id='description-text'>I make conlangs, program, and want to pursue linguistics.</small></p>
-                  <p>
-                    <select id='langSelect'>
-                      <option value='en'>english</option>
-                      <option value='fr'>français</option>
-                      <option value='es'>español</option>
-                      <option value='gu'>ગુજરાતી</option>
-                      <option value='ang'>ænglisċ</option>
-                    </select>
-                  </p>
                 </td>
                 <td colspan='2' style='max-width: 66.666666%'>
                   <div class="social-grid" style="display: flex;flex-wrap: wrap;justify-content: center;gap: 10px;width: 100%;height: 100%;">
@@ -339,7 +330,7 @@
                   <tr>
                     <td>
                       <a
-                        href="conlangs/ampabru.html"
+                        href="conlangs/ampabru.xml"
                         >Ampābru</a
                       >
                     </td>
@@ -533,6 +524,13 @@
         <br class='hidden'/>
         <span class='nav-text' id='blog-nav-item'>blog</span>
       </div>
+      <select class="nav-item" id='langSelect'>
+        <option value='en'>english</option>
+        <option value='fr'>français</option>
+        <option value='es'>español</option>
+        <option value='gu'>ગુજરાતી</option>
+        <option value='ang'>ænglisċ</option>
+      </select>
       
     </nav>
     
@@ -540,7 +538,7 @@
       // Navbar functionality
       document.addEventListener('DOMContentLoaded', function() {
         // Select home tab
-        const navItems = document.querySelectorAll('.nav-item');
+        const navItems = document.querySelectorAll('div.nav-item');
         const contentSections = document.querySelectorAll('.content-section');
         
         // Function to handle nav item clicks

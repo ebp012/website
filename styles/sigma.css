@@ -182,6 +182,7 @@ html, body {
   overflow: hidden;
   filter: brightness(1.2);
   z-index: 9999;
+
 }
 
 .nav-item:hover, .nav-item.nbtn-white:hover, #header:hover {
@@ -2260,4 +2261,9 @@ blunk {
 
 .desk-paper b {
   font-family: georgia, times, serif;
+}
+strong {font-family: Georgia, 'Times New Roman', Times, serif !important; font-weight: bold !important;}
+.nav-bar .nav-item{height:auto!important;min-height:0!important;max-height:none!important;align-self:stretch;display:flex;align-items:center;justify-content:center}
+#langSelect.nav-item {
+  max-width: 99px;
 }

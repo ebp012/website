@@ -1,12 +1,12 @@
 const text = [
-    [['about-me-header'],'about me','à propos de moi','según mí','મારી વિશે','ymbe mē'],
+    [['about-me-header'],'about me','à propos de moi','sobre mí','મારી વિશે','ymbe mē'],
     [['hello-text'],'hello, I\'m Eshaan Patel','bonjour, j\'suis Esha Patel','hola, soy Esha Patel','કેમ છે, હું ઈશાન પટેલ છું.','wilcume! iċ eom Īsċa Pœttel.'],
     [['description-text'],'I make conlangs, program, and hope to pursue linguistics.','je crée des conlangs, programme, et espère poursuivre la linguistique.','yo creo conlangs, programo la computadora, y espero que podré porseguir la lingüística.','હું નવા ભાષાઓ બનાવતી હઉ છું, કમ્પ્યૂટર માટે પ્રોગ્રામો બનાવતી હઉ છું, અને હું મોટી થઉ ત્યારે મને ભાષાશાસ્ત્ર ભણું છે.','iċ wyrċe on ġeworhte sprǣċa, reccenere-wyrċinga, ænd sœ̄ċe wyrċan in sprǣċlār.'],
     [['ongoing-projects'],'ongoing projects','projets en cours','proyectos incompletos','ચાલતાં કામો','weorc hæfd nū'],
     [['blogger-title'],'recent blog posts','articles récentes du blog','publicaciones recientes del blog','બ્લૉગની સૌથી નવા પોસ્ટો','nīewe wēblogges word'],
     [['blog-nav-item'],'blog','blog','blog','બ્લૉગ','wēblog'],
     [['bio-nav-item'],'bio','bio','bio','મારી વિશે','ymbe mē'],
-    [['blog-title'],'<blink>esha\'s</blink>&nbsp;<blunk>website</blunk>','<blunk>site web de</blunk>&nbsp;<blink>esha</blink>','<blunk>sitio web de</blunk>&nbsp;<blink>esha</blink>','<blink>ઈશાન ની</blink>&nbsp;<blunk>વેબ સાઇટ</blunk>','<blink>īsċan</blink>&nbsp;<blunk>wēbstede</blunk>'],
+    [['blog-title'],'<blink>esha\'s</blink>&#160;<blunk>website</blunk>','<blunk>site web de</blunk>&#160;<blink>esha</blink>','<blunk>sitio web de</blunk>&#160;<blink>esha</blink>','<blink>ઈશાન ની</blink>&#160;<blunk>વેબ સાઇટ</blunk>','<blink>īsċan</blink>&#160;<blunk>wēbstede</blunk>'],
     [['tab-title'],'esha\'s website','site web de esha','sitio web de esha','ઈશ ની વેબ સાઇટ','īsċan wēbstede'],
     [['project-section-header','projects-nav-item'],'projects','projets','proyectos','કામો','weorc'],
     [['programming-tab-text','programming-header-text'],'programming','programmation','programación','કમ્પ્યૂટરના પ્રોગ્રામો','wyrċing þȳ reccenere'],
@@ -33,7 +33,11 @@ function singleton(id,name) {
 }
 function chooseLanguage(langIndex) {
     for (let a of text) {
-        for (let b of a[0]) document.querySelector('#' + b).innerHTML = a[langIndex];
+        for (let b of a[0]) {
+            const c = document.querySelector('#' + b);
+            if (c) c.innerHTML = a[langIndex];
+        }
+        //for (let b of a[0]) document.querySelector('#' + b).innerHTML = a[langIndex];
     }
 }
 
@@ -70,3 +74,12 @@ document.addEventListener('DOMContentLoaded', () => {
         updateLanguage();
     });
 });
+function langChanger() {
+    const a = document.querySelector("#langSelect").value;
+    const b1 = document.querySelectorAll(".desk-paper, .page-nav");
+    const c = document.querySelectorAll(".desk-paper[lang=" + a + "], .page-nav[lang=" + a + "]");
+    // go through all of the desk-paper s and tables of contents and hide all those bitches
+    for (let d of b1) d.style.display = "none";
+    // go through all of the desk-paper s and tables of contents of the right language and show all those bitches
+    for (let d of c) d.style.display = "block";
+}
