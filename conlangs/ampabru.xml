@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="master.xsl"?>
+<?xml-stylesheet type="text/xsl" href="../styles/sigma.xsl"?>
 <page type='article' colour='blue'>
     <title>Ampābru</title>
     <pagetitle>Ampābru</pagetitle>
@@ -263,10 +263,12 @@
                         <td>[+fric]→ʰ/[+uvular]_,!V[+uvular]_</td>
                     </tr>
                     <tr>
-                        z→ɾʲ (z/ɾʲ is loanword-exclusive)
+                        <td></td>
+                        <td>z→ɾʲ (z/ɾʲ is loanword-exclusive)</td>
                     </tr>
                     <tr>
-                        ʒ→ʐ→ɽʲ (ʒ/ɽʲ is loanword-exclusive)
+                        <td></td>
+                        <td>ʒ→ʐ→ɽʲ (ʒ/ɽʲ is loanword-exclusive)</td>
                     </tr>
                     <tr>
                         <td></td>
@@ -1001,31 +1003,30 @@
                 <tbody>
                     <tr>
                         <th>Agentive</th>
-                        <td>-ā</td>
-                        <td>-i</td>
-                        <td colspan='3'>-{ō,o}</td>
+                        <td>-{ā,am}</td>
+                        <td>-{i,ia}</td>
+                        <td colspan='3'>-ō</td>
                     </tr>
                     <tr>
                         <th>Patientive</th>
-                        <td>-āǹ</td>
-                        <td rowspan='3'>-iǹ, -ĩ, -i</td>
-                        <td colspan='3'>-{ōǹ,õ}</td>
+                        <td rowspan='2'>-āǹ</td>
+                        <td rowspan='2'>-iǹ</td>
+                        <td colspan='2'>-ōǹ</td>
                     </tr>
                     <tr>
                         <th>Vocative</th>
-                        <td rowspan='3'>-ã</td>
-                        <td rowspan='3'>-eù</td>
                     </tr>
                     <tr>
                         <th>Dative</th>
+                        <td rowspan='3'>-ē</td>
+                        <td rowspan='3'>-iē</td>
+                        <td rowspan='2' colspan='3'>-eù</td>
                     </tr>
                     <tr>
                         <th>Genitive</th>
                     </tr>
                     <tr>
                         <th>Locative</th>
-                        <td>-ē</td>
-                        <td>-iē</td>
                         <td>-ayē</td>
                         <td>-iyē</td>
                         <td>-õē</td>
@@ -1040,13 +1041,33 @@
         <p>In the below table,  a form $a/$b indicates that the former is for a masculine subject and the latter for a feminine subject.</p>
         <p>There are four verb conjugations: the -(r)a verbs largely descended from Latin -ere, the -(r)ā verbs largely descended from Latin -are, the -(r)i verbs largely descended from Latin -ire, and the -eùr verbs largely descended from Latin -uere; conjugation of the lattermost is basically identical to conjugating a -(r)a verb apart from the infinitive, participles, and the present indicative plural forms in the first and third persons.</p>
         <p>The formal second person conjugations evolved from stressed versions of the third person conjugations; this is since Latin "tuus", whose accusative was "tuum" (whence the 2<sup>nd</sup> person formal singular pronoun) is in the third person unlike Latin "tu" by itself. Usually, the masculine form of gender-conjugated forms is the original form, and the feminine forms arose through analogy with nouns (the effect of feminine nouns ending in -i).</p>
+        <p>Continuous Present and Continuous Past evolved from Latin "stare" (to stand) on present participle; cognate with Spanish estar + pres. participle, but this is in the reverse order than that.</p>
         <div class='table-wrapper'>
             <table class='non'>
                 <thead>
                     <tr>
-                        <td colspan='2' rowspan='2'>Present Indicative</td>
+                        <td colspan='2' rowspan='4'>Indicative</td>
+                        <td colspan='9'>Non-Past</td>
+                        <td colspan='8'>Past</td>
+                    </tr>
+                    <tr>
+                        <td colspan='7'>Simple</td>
+                        <td colspan='2'>Continuous</td>
+                        <td colspan='4'>Preterite</td>
+                        <td colspan='2'>Habitual</td>
+                        <td colspan='2'>Continuous</td>
+                    </tr>
+                    <tr>
                         <td colspan='3'>Singular</td>
                         <td colspan='4'>Plural</td>
+                        <td>Singular</td>
+                        <td>Plural</td>
+                        <td colspan='2'>Singular</td>
+                        <td colspan='2'>Plural</td>
+                        <td>Singular</td>
+                        <td>Plural</td>
+                        <td>Singular</td>
+                        <td>Plural</td>
                     </tr>
                     <tr>
                         <td>-(r)a</td>
@@ -1057,6 +1078,24 @@
                         <td>-eùr</td>
                         <td>-(r)ā</td>
                         <td>-(r)i</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r)a</td>
+                        <td>-(r){ā,i}</td>
+
+                        <td>-(r)a</td>
+                        <td>-(r){ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
                     </tr>
                 </thead>
                 <tbody>
@@ -1069,6 +1108,23 @@
                         <td>-eùmha</td>
                         <td>-āmha</td>
                         <td>-imha</td>
+
+                        <td>-ntha/nthi</td>
+
+                        <td>-nthāmha</td>
+
+                        <td colspan='2'>-aì/e</td>
+
+                        <td>-āmha</td>
+                        <td>-imha</td>
+
+                        <td>-ya</td>
+
+                        <td>-yamha</td>
+
+                        <td rowspan='4'>-rētā/rēti</td>
+
+                        <td rowspan='4'>-rētē</td>
                     </tr>
                     <tr>
                         <th rowspan='2'>2<sup>nd</sup> Person</th>
@@ -1080,6 +1136,19 @@
                         <td colspan='2'>-atha</td>
                         <td>-ātha</td>
                         <td>-itha</td>
+
+                        <td rowspan='2'>-nthāš</td>
+                        <td rowspan='2'>-nāth</td>
+
+                        <td rowspan='2'>-āšttha</td>
+                        <td rowspan='2'>-išttha</td>
+
+                        <td rowspan='2'>-āšttša</td>
+                        <td rowspan='2'>-išttša</td>
+
+                        <td rowspan='2'>-yaš</td>
+                        
+                        <td rowspan='2'>-yašttša</td>
                     </tr>
                     <tr>
                         <th>formal</th>
@@ -1098,6 +1167,19 @@
                         <td>-eùnta</td>
                         <td>-anta</td>
                         <td>-eùnta</td>
+
+                        <td>-nthā/nthi</td>
+
+                        <td>-naǹ</td>
+
+                        <td colspan='2'>-aì/e</td>
+                        
+                        <td>-raùnta</td>
+                        <td>-reùnta</td>
+
+                        <td>-ya</td>
+
+                        <td>-yanta</td>
                     </tr>
                 </tbody>
             </table>
@@ -1107,9 +1189,20 @@
             <table class='non'>
                 <thead>
                     <tr>
-                        <td colspan='2' rowspan='2'>Present Imperative</td>
+                        <td colspan='2' rowspan='4'>Imperative</td>
+                        <td colspan='7'>Non-Past</td>
+                        <td colspan='2'>Past</td>
+                    </tr>
+                    <tr>
+                        <td colspan='7'>Simple</td>
+                        <td colspan='2'>Continuous</td>
+                    </tr>
+                    <tr>
                         <td colspan='3'>Singular</td>
                         <td colspan='4'>Plural</td>
+
+                        <td colspan='1'>Singular</td>
+                        <td colspan='1'>Plural</td>
                     </tr>
                     <tr>
                         <td>-(r)a</td>
@@ -1120,6 +1213,10 @@
                         <td>-eùr</td>
                         <td>-(r)ā</td>
                         <td>-(r)i</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
                     </tr>
                 </thead>
                 <tbody>
@@ -1130,6 +1227,10 @@
                         <td>-yanna/yannhi</td>
 
                         <td colspan='4'>-ām</td>
+
+                        <td>-ranna/ranni</td>
+
+                        <td>-ramha</td>
                     </tr>
                     <tr>
                         <th rowspan='2'>2<sup>nd</sup> Person</th>
@@ -1142,6 +1243,10 @@
                         <td>-eùnt</td>
                         <td>-ānt</td>
                         <td>-eùnt</td>
+
+                        <td>-ra</td>
+
+                        <td>-ratha</td>
                     </tr>
                     <tr>
                         <th>formal</th>
@@ -1152,6 +1257,10 @@
                         <td>-eùn{t,h}a</td>
                         <td>-ānha</td>
                         <td>-eùn{t,h}a</td>
+
+                        <td>-raù</td>
+
+                        <td>-ranha</td>
                     </tr>
                 </tbody>
             </table>
@@ -1162,9 +1271,25 @@
             <table class='non'>
                 <thead>
                     <tr>
-                        <td colspan='2' rowspan='2'>Present Subjunctive</td>
-                        <td colspan='3'>Singular</td>
-                        <td colspan='3'>Plural</td>
+                        <td colspan='2' rowspan='4'>Subjunctive</td>
+                        <td colspan='4'>Non-Past</td>
+                        <td colspan='7'>Past</td>
+                    </tr>
+                    <tr>
+                        <td colspan='4'>Simple</td>
+                        <td colspan='3'>Preterite</td>
+                        <td colspan='2'>Habitual</td>
+                        <td colspan='2'>Continuous</td>
+                    </tr>
+                    <tr>
+                        <td colspan='2'>Singular</td>
+                        <td colspan='2'>Plural</td>
+                        <td colspan='2'>Singular</td>
+                        <td colspan='1'>Plural</td>
+                        <td colspan='1'>Singular</td>
+                        <td colspan='1'>Plural</td>
+                        <td colspan='1'>Singular</td>
+                        <td colspan='1'>Plural</td>
                     </tr>
                     <tr>
                         <td>-(r)a</td>
@@ -1172,6 +1297,19 @@
 
                         <td>-(r)a</td>
                         <td>-(r){ā,i}</td>
+
+                        <td>-(r)a</td>
+                        <td>-(r){ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
                     </tr>
                 </thead>
                 <tbody>
@@ -1182,6 +1320,19 @@
 
                         <td>-āmha</td>
                         <td>-yamha</td>
+
+                        <td>-ri</td>
+                        <td>-si</td>
+
+                        <td>-rimha</td>
+
+                        <td>-ra</td>
+
+                        <td>-ramhē</td>
+
+                        <td rowspan='2'>-rēt</td>
+
+                        <td>-rēmhat</td>
                     </tr>
                     <tr>
                         <th colspan='2'>2<sup>nd</sup> Person</th>
@@ -1190,6 +1341,16 @@
 
                         <td>-ātha</td>
                         <td>-yatha</td>
+
+                        <td colspan='2'>-šri</td>
+
+                        <td>-ritha</td>
+
+                        <td>-šra</td>
+
+                        <td>-rathē</td>
+
+                        <td>-rēthat</td>
                     </tr>
                     <tr>
                         <th colspan='2'>3<sup>rd</sup> Person</th>
@@ -1198,6 +1359,19 @@
 
                         <td>-ānta</td>
                         <td>-eùnta</td>
+
+                        <td>-ri</td>
+                        <td>-si</td>
+
+                        <td>-rinta</td>
+
+                        <td>-ra</td>
+
+                        <td>-rēǹ</td>
+
+                        <td>-rōt</td>
+
+                        <td>-rant</td>
                     </tr>
                 </tbody>
             </table>
@@ -1207,11 +1381,41 @@
             <table class='non'>
                 <thead>
                     <tr>
-                        <td colspan='2' rowspan='2'>Present Presumptive</td>
+                        <td colspan='2' rowspan='4'>Presumptive</td>
+                        <td colspan='2' rowspan='2'>Non-Past</td>
+                        <td colspan='6'>Past</td>
+                    </tr>
+                    <tr>
+                        <td colspan='2'>Preterite</td>
+                        <td colspan='2'>Habitual</td>
+                        <td colspan='2'>Continuous</td>
+                    </tr>
+                    <tr>
+                        <td>Singular</td>
+                        <td>Plural</td>
+
+                        <td>Singular</td>
+                        <td>Plural</td>
+
+                        <td>Singular</td>
+                        <td>Plural</td>
+
                         <td>Singular</td>
                         <td>Plural</td>
                     </tr>
                     <tr>
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
                         <td>-(r){a,ā,i}</td>
 
                         <td>-(r){a,ā,i}</td>
@@ -1223,6 +1427,18 @@
                         <td>-rrā/rri</td>
 
                         <td>-rramha</td>
+
+                        <td>-rraì/rre</td>
+
+                        <td>-rrāmha</td>
+
+                        <td rowspan='4'>-rrēta/rrēti</td>
+
+                        <td rowspan='4'>-rretē</td>
+
+                        <td rowspan='4'>-rrēta/rrēti</td>
+
+                        <td rowspan='4'>-<abbr title='this form is increasingly disappearing; younger speakers are increasingly merging the past continuous subjunctive into the past habitual subjunctive'>rritē</abbr></td>
                     </tr>
                     <tr>
                         <th rowspan='2'>2<sup>nd</sup> Person</th>
@@ -1230,6 +1446,10 @@
                         <td>-rraš</td>
 
                         <td>-rratha</td>
+
+                        <td rowspan='2'>-rrāšttha</td>
+
+                        <td rowspan='2'>-rrāšttša</td>
                     </tr>
                     <tr>
                         <th>formal</th>
@@ -1242,6 +1462,10 @@
                         <td>-rrā/rri</td>
 
                         <td>-rranta</td>
+
+                        <td>-rra</td>
+
+                        <td>-rraùnta</td>
                     </tr>
                 </tbody>
             </table>
@@ -1251,11 +1475,50 @@
             <table class='non'>
                 <thead>
                     <tr>
-                        <td colspan='2' rowspan='2'>Present Contrafactual</td>
+                        <td colspan='2' rowspan='4'>Contrafactual</td>
+                        <td colspan='4'>Non-Past</td>
+                        <td colspan='6'>Past</td>
+                    </tr>
+                    <tr>
+                        <td colspan='2'>Simple</td>
+                        <td colspan='2'>Continuous</td>
+                        <td colspan='2'>Preterite</td>
+                        <td colspan='2'>Habitual</td>
+                        <td colspan='2'>Continuous</td>
+                    </tr>
+                    <tr>
+                        <td>Singular</td>
+                        <td>Plural</td>
+
+                        <td>Singular</td>
+                        <td>Plural</td>
+
+                        <td>Singular</td>
+                        <td>Plural</td>
+
+                        <td>Singular</td>
+                        <td>Plural</td>
+
                         <td>Singular</td>
                         <td>Plural</td>
                     </tr>
                     <tr>
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
+                        <td>-(r){a,ā,i}</td>
+
                         <td>-(r){a,ā,i}</td>
 
                         <td>-(r){a,ā,i}</td>
@@ -1267,6 +1530,22 @@
                         <td rowspan='2'>-at</td>
 
                         <td>-aìmha</td>
+
+                        <td rowspan='3'>-nthē</td>
+                        
+                        <td rowspan='3'>-ntheyē</td>
+
+                        <td rowspan='3'>-e</td>
+
+                        <td rowspan='3'>-ye</td>
+
+                        <td rowspan='3'>-trā/tri</td>
+
+                        <td rowspan='3'>-trē</td>
+
+                        <td rowspan='3'>-trat</td>
+                        
+                        <td rowspan='3'>-treyat</td>
                     </tr>
                     <tr>
                         <th colspan='2'>2<sup>nd</sup> Person</th>

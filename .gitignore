@@ -12,3 +12,4 @@ schoolwork/*
 */build.sh
 *.wasm
 stuff.*
+backend/
