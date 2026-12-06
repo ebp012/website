@@ -13,3 +13,6 @@ schoolwork/*
 *.wasm
 stuff.*
 backend/
+*.backup.*
+*-backup.*
+templates/
