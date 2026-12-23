@@ -1,6 +1,6 @@
 const text = [
     [['about-me-header'],'about me','à propos de moi','sobre mí','મારી વિશે','ymbe mē'],
-    [['hello-text'],'hello, I\'m Eshaan Patel','bonjour, j\'suis Esha Patel','hola, soy Esha Patel','કેમ છે, હું ઈશાન પટેલ છું.','wilcume! iċ eom Īsċa Pœttel.'],
+    [['hello-text'],'hello, I\'m Esha Patel','bonjour, je suis Esha Patel','hola, soy Esha Patel','કેમ છે, હું ઈશાન પટેલ છું.','wilcume! iċ eom Īsċa Pœttel.'],
     [['description-text'],'I make conlangs, program, and hope to pursue linguistics.','je crée des conlangs, programme, et espère poursuivre la linguistique.','yo creo conlangs, programo la computadora, y espero que podré porseguir la lingüística.','હું નવા ભાષાઓ બનાવતી હઉ છું, કમ્પ્યૂટર માટે પ્રોગ્રામો બનાવતી હઉ છું, અને હું મોટી થઉ ત્યારે મને ભાષાશાસ્ત્ર ભણું છે.','iċ wyrċe on ġeworhte sprǣċa, reccenere-wyrċinga, ænd sœ̄ċe wyrċan in sprǣċlār.'],
     [['ongoing-projects'],'ongoing projects','projets en cours','proyectos incompletos','ચાલતાં કામો','weorc hæfd nū'],
     [['blogger-title'],'recent blog posts','articles récentes du blog','publicaciones recientes del blog','બ્લૉગની સૌથી નવા પોસ્ટો','nīewe wēblogges word'],
